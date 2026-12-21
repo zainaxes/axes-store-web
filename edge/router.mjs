@@ -1,5 +1,5 @@
 const pagesOrigin = 'https://axes-store-web.pages.dev'
-const files = new Set(['/', '/index.html', '/figma.svg', '/store.svg', '/roblox.svg'])
+const files = new Set(['/', '/index.html', '/favicon.ico', '/figma.svg', '/store.svg', '/roblox.svg'])
 
 export function isStorefront(method, pathname) {
   if (method !== 'GET' && method !== 'HEAD') return false
@@ -18,6 +18,7 @@ export default {
     if (!isStorefront(request.method, pathname)) return fetch(request)
     const url = new URL(pagesOrigin)
     url.pathname = pathname === '/index.html' ? '/' : pathname
+    if (pathname === '/favicon.ico') url.pathname = '/store.svg'
     const headers = new Headers()
     for (const name of ['If-None-Match', 'If-Modified-Since', 'Range']) {
       if (request.headers.has(name)) headers.set(name, request.headers.get(name))

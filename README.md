@@ -31,3 +31,11 @@ Run `npm.cmd test` with Google Chrome installed. The task builds the production 
 The catalog uses a local snapshot of [Microsoft Store](https://apps.microsoft.com/) product artwork and metadata. Each available product ID appears in `src/metadata.json`. Additional UI screenshots come from [Figma Learn](https://help.figma.com/hc/en-us/articles/15297425105303-Explore-design-files), [Figma's editor tour](https://help.figma.com/hc/en-us/articles/30925881896727-FD4B-Navigate-Figma-Design-files) and the [VS Code interface guide](https://code.visualstudio.com/docs/getstarted/userinterface). Product names and artwork belong to their respective owners. Confirm distribution rights before publishing.
 
 The rail uses [Fluent UI System Icons](https://github.com/microsoft/fluentui-system-icons) under the [MIT license](public/rail/LICENSE.txt). Other controls use Lucide. The original screen recording stays in `ref` and is excluded from the built site.
+
+## Production
+
+[store.zainaxes.com](https://store.zainaxes.com/) serves the storefront. Pushes to the main branch of zainaxes/axes-store-web trigger Cloudflare Pages to run `npm run build` and publish `dist` at [axes-store-web.pages.dev](https://axes-store-web.pages.dev/).
+
+The separate `axes-store-web-router` Worker selects the public storefront files. The existing `axes-store` Worker remains the Custom Domain origin for app pages, API calls, release redirects and update checks. Keep that binding in place.
+
+After changing routing rules, run `npm test` and deploy the router with `wrangler deploy --config edge/wrangler.toml` using an authorized Cloudflare account. Ordinary storefront changes only need a push to main. Removing the router's route in Cloudflare restores the original storefront.
