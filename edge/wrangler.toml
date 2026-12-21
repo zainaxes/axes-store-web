@@ -1,0 +1,6 @@
+name = "axes-store-web-router"
+main = "router.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "store.zainaxes.com/*", zone_name = "zainaxes.com" }]
