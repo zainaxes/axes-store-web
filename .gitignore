@@ -1,0 +1,11 @@
+node_modules
+dist
+.tmp_frames
+*.log
+.playwright
+
+ref/
+high/
+.wrangler/
+.dev.vars*
+.env*

@@ -1,0 +1,700 @@
+{
+  "age": {
+    "storeID": "9N94NCGM1Q2N",
+    "publisher": "Xbox Game Studios",
+    "developer": "World's Edge, Relic Entertainment",
+    "rating": 4.2,
+    "count": 2209,
+    "size": "103.5 GB",
+    "date": "2021-10-28",
+    "age": "T",
+    "advice": "Mild Blood, Mild Violence, Users Interact",
+    "languages": "English, Chinese, Czech, Danish, Dutch, Finnish",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "DirectX 12 API, Hardware Feature Level 12",
+      "Memory": "8 GB",
+      "Video Memory": "Not specified",
+      "Processor": "Intel Core i5-6300U or AMD Ryzen 5 2400G | CPU with AVX support required",
+      "Graphics Processor": "Intel HD 520 or AMD Radeon RX Vega 11"
+    }
+  },
+  "among": {
+    "storeID": "9NG07QJNK38J",
+    "publisher": "Innersloth",
+    "developer": "Innersloth",
+    "rating": 4.4,
+    "count": 10278,
+    "size": "1.2 GB",
+    "date": "2021-12-14",
+    "age": "E10+",
+    "advice": "Fantasy Violence, Mild Blood, In-Game Purchases",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 10",
+      "Memory": "1 GB",
+      "Processor": "SSE2 instruction set support"
+    }
+  },
+  "arc": {
+    "storeID": "9NDF1F263RZ4",
+    "publisher": "Embark Studios",
+    "developer": "Embark Studios",
+    "rating": 3,
+    "count": 1048,
+    "size": "56.6 GB",
+    "date": "2025-10-30",
+    "age": "T",
+    "advice": "Blood, Violence, In-Game Purchases",
+    "languages": "English, Chinese, French, German, Italian, Japanese",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "DirectX 12 API, Hardware Feature Level 11",
+      "Memory": "12 GB",
+      "Processor": "Intel Core i5-6600K or AMD Ryzen R5 1600 processor",
+      "Graphics Processor": "NVIDIA GeForce GTX 1050 Ti or AMD Radeon RX 580 or Intel Arc A380"
+    }
+  },
+  "bedrock": {
+    "storeID": "9NBLGGH2JHXJ",
+    "publisher": "Microsoft Studios",
+    "developer": "Mojang Studios",
+    "rating": 4.4,
+    "count": 779923,
+    "size": "2.1 GB",
+    "date": "2015-07-14",
+    "age": "E10+",
+    "advice": "Fantasy Violence, In-Game Purchases, Users Interact",
+    "languages": "English, Bulgarian, Chinese, Czech, Danish, Dutch",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 11",
+      "Memory": "4 GB",
+      "Processor": "Intel Celeron J4105 | AMD FX-4100",
+      "Graphics Processor": "Intel HD Graphics 4000 | AMD Radeon R5"
+    }
+  },
+  "blender": {
+    "storeID": "9PP3C07GTVRH",
+    "publisher": "Blender Foundation",
+    "developer": "Blender Foundation",
+    "rating": 4.6,
+    "count": 4696,
+    "size": "443 MB",
+    "date": "2018-11-01",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 17763.0 or higher",
+      "Architecture": "x64, Arm64",
+      "Memory": "2 GB",
+      "Video Memory": "Not specified"
+    }
+  },
+  "canva": {
+    "storeID": "XP8K17RNMM8MTN",
+    "publisher": "Canva",
+    "developer": "Canva Pty Ltd",
+    "rating": 4.7,
+    "count": 54759,
+    "size": "256 MB",
+    "date": "2020-05-26",
+    "age": "E",
+    "advice": "In-App Purchases, Users Interact",
+    "languages": "English, Afrikaans, Albanian, Arabic, Armenian, Assamese",
+    "spec": {
+      "Architecture": "x86, x64",
+      "OS": "Windows 10 or higher",
+      "Memory": "1 GB",
+      "DirectX": "Version 9",
+      "Processor": "At least Intel I3 7th generation or AMD Ryzen 3 1000"
+    }
+  },
+  "capcut": {
+    "storeID": "XP9KN75RRB9NHS",
+    "publisher": "BYTEDANCE PTE. LTD",
+    "developer": "Bytedance Pte. Ltd.",
+    "rating": 4.8,
+    "count": 96879,
+    "size": "592 MB",
+    "date": "2022-08-15",
+    "age": "T",
+    "advice": "Mild Violence, In-App Purchases",
+    "languages": "English",
+    "spec": {
+      "Architecture": "x64, Arm64",
+      "OS": "Windows 10 or higher",
+      "Memory": "8 GB",
+      "DirectX": "Version 9",
+      "Video Memory": "2 GB",
+      "Processor": "Intel® Core 6th Generation or later CPU or AMD Ryzen™ 1000 Series or later CPU",
+      "Graphics Processor": "NVIDIA GTX 900 series and above; AMD RX560 and above; Intel HD 5500 and above; graphics driver dated 2018 or newer; 2 GB GPU VRAM (core graphics shared RAM, included in total RAM)"
+    }
+  },
+  "chatgpt": {
+    "storeID": "9NT1R1C2HH7J",
+    "publisher": "OpenAI",
+    "developer": "OpenAI",
+    "rating": 4.1,
+    "count": 2949,
+    "size": "298 MB",
+    "date": "2024-09-07",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-App Purchases",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64, Arm64"
+    }
+  },
+  "claude": {
+    "storeID": "9P6K58THS811",
+    "publisher": "Anthropic, PBC",
+    "developer": "Anthropic, PBC",
+    "rating": 4.5,
+    "count": 141,
+    "size": "333 MB",
+    "date": "2026-09-30",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-App Purchases",
+    "languages": "English, French, German, Hindi, Indonesian, Italian",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64, Arm64"
+    }
+  },
+  "cod": {
+    "storeID": "9NPQXS734SZW",
+    "publisher": "Activision Publishing Inc.",
+    "developer": "Infinity Ward",
+    "rating": 2.6,
+    "count": 20,
+    "size": "344.4 GB",
+    "date": "2026-10-30",
+    "age": "M",
+    "advice": "Blood and Gore, Intense Violence, Strong Language",
+    "languages": "English, Arabic, Chinese, French, German, Italian",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "copilot": {
+    "storeID": "XP9CXNGPPJ97XX",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft Corporation",
+    "rating": 4.5,
+    "count": 200345,
+    "size": "110 MB",
+    "date": "2023-09-26",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised",
+    "languages": "English, Afrikaans, Albanian, Amharic, Arabic, Armenian",
+    "spec": {
+      "Architecture": "neutral",
+      "OS": "Windows 10 or higher"
+    }
+  },
+  "designer": {
+    "storeID": "9PJGRCLDLX5V",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft",
+    "rating": 3.8,
+    "count": 153,
+    "size": "2 MB",
+    "date": "2022-09-14",
+    "age": "E",
+    "advice": "In-App Purchases",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 16299.0 or higher",
+      "Architecture": "x86, neutral"
+    }
+  },
+  "discord": {
+    "storeID": "XPDC2RH70K22MN",
+    "publisher": "Discord, Inc.",
+    "developer": "Discord, Inc.",
+    "rating": 4.4,
+    "count": 18470,
+    "size": "160 MB",
+    "date": "2015-05-13",
+    "age": "T",
+    "advice": "In-App Purchases, Users Interact",
+    "languages": "English, Bulgarian, Chinese, Croatian, Czech, Danish",
+    "spec": {
+      "Architecture": "x86, x64",
+      "OS": "Windows 10 or higher",
+      "Memory": "2 GB",
+      "Processor": "2 GHz"
+    }
+  },
+  "dungeons": {
+    "storeID": "9PM3J18QM4Q3",
+    "publisher": "Xbox Game Studios",
+    "developer": "Mojang Studios / Double Eleven",
+    "rating": 3.6,
+    "count": 361,
+    "size": "11.0 GB",
+    "date": "2026-09-29",
+    "age": "E10+",
+    "advice": "Fantasy Violence, In-Game Purchases, Users Interact",
+    "languages": "English, Chinese, Dutch, French, German, Italian",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "expedition": {
+    "storeID": "9PPT8K6GQHRZ",
+    "publisher": "Kepler Interactive",
+    "developer": "Sandfall Interactive",
+    "rating": 4.5,
+    "count": 4318,
+    "size": "47.3 GB",
+    "date": "2025-04-24",
+    "age": "M",
+    "advice": "Blood and Gore, Strong Language, Suggestive Themes",
+    "languages": "English, Arabic, Chinese, Czech, French, German",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "Memory": "8 GB",
+      "Processor": "Intel Core i7-8700K / AMD Ryzen 5 1600X",
+      "Graphics Processor": "NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 5600 XT 6 GB / Intel Arc A380 6 GB"
+    }
+  },
+  "flight": {
+    "storeID": "9P2VGCTBMM52",
+    "publisher": "Xbox Game Studios",
+    "developer": "Asobo Studio",
+    "rating": 3.6,
+    "count": 2125,
+    "size": "10.8 GB",
+    "date": "2024-11-19",
+    "age": "E",
+    "advice": "In-Game Purchases, Users Interact",
+    "languages": "English, Chinese, Dutch, Finnish, French, German",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "fortnite": {
+    "storeID": "BT5P2X999VH2",
+    "publisher": "Epic Games Inc.",
+    "developer": "Epic Games Inc.",
+    "rating": 4.3,
+    "count": 23800,
+    "size": "56.0 GB",
+    "date": "2017-07-25",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-Game Purchases, Users Interact",
+    "languages": "English, Arabic, Chinese, French, German, Indonesian",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "forza": {
+    "storeID": "9NKX70BBCDRN",
+    "publisher": "Xbox Game Studios",
+    "developer": "Playground Games",
+    "rating": 4.2,
+    "count": 18666,
+    "size": "159.9 GB",
+    "date": "2021-11-09",
+    "age": "E",
+    "advice": "In-Game Purchases, Users Interact",
+    "languages": "English, Chinese, Czech, Danish, Dutch, Finnish",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "Memory": "8 GB",
+      "Video Memory": "4 GB",
+      "Processor": "Intel i5-4460 OR AMD Ryzen 3 1200",
+      "Graphics Processor": "NVidia GTX 970, AMD RX 470, OR Intel Arc A380"
+    }
+  },
+  "hades": {
+    "storeID": "9P8DL6W0JBB8",
+    "publisher": "Supergiant Games",
+    "developer": "Supergiant Games",
+    "rating": 4.7,
+    "count": 867,
+    "size": "11.9 GB",
+    "date": "2021-08-13",
+    "age": "T",
+    "advice": "Alcohol Reference, Blood, Mild Language",
+    "languages": "English, Chinese, French, German, Italian, Japanese",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 10",
+      "Memory": "4 GB",
+      "Video Memory": "1 GB",
+      "Processor": "Dual Core 2.4 GHz"
+    }
+  },
+  "halo": {
+    "storeID": "9PP5G1F0C2B6",
+    "publisher": "Xbox Game Studios",
+    "developer": "343 Industries",
+    "rating": 3.9,
+    "count": 12846,
+    "size": "134.5 GB",
+    "date": "2021-11-15",
+    "age": "T",
+    "advice": "Blood, Mild Language, Violence",
+    "languages": "English, Chinese, Danish, Dutch, Finnish, French",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "DirectX 12 API, Hardware Feature Level 11",
+      "Memory": "8 GB",
+      "Video Memory": "4 GB",
+      "Processor": "AMD Ryzen 5 1600 or Intel i5-4440",
+      "Graphics Processor": "AMD RX 570 or Nvidia GTX 1050 Ti"
+    }
+  },
+  "java": {
+    "storeID": "9PJ8266BHFWN",
+    "publisher": "Microsoft Studios",
+    "developer": "Mojang Studios",
+    "rating": 4.7,
+    "count": 11738,
+    "size": "72 MB",
+    "date": "2011-11-18",
+    "age": "E10+",
+    "advice": "Fantasy Violence, Users Interact",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "knight": {
+    "storeID": "9MW9469V91LM",
+    "publisher": "Team Cherry",
+    "developer": "Team Cherry",
+    "rating": 4.7,
+    "count": 1946,
+    "size": "5.3 GB",
+    "date": "2018-09-25",
+    "age": "E10+",
+    "advice": "Fantasy Violence, Mild Blood",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 10",
+      "Memory": "4 GB",
+      "Processor": "Intel Core 2 Duo E5200",
+      "Graphics Processor": "GeForce 9800GTX+ (1GB)"
+    }
+  },
+  "launcher": {
+    "storeID": "9PGW18NPBZV5",
+    "publisher": "Microsoft Studios",
+    "developer": "Mojang Studios",
+    "rating": 4,
+    "count": 153523,
+    "size": "11 MB",
+    "date": "2021-11-02",
+    "age": "E10+",
+    "advice": "Fantasy Violence, Users Interact",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "minecraft": {
+    "storeID": "9NXP44L49SHJ",
+    "publisher": "Microsoft Studios",
+    "developer": "Mojang Studios",
+    "rating": 4.4,
+    "count": 949611,
+    "size": "2.2 GB",
+    "date": "2022-06-06",
+    "age": "E10+",
+    "advice": "Fantasy Violence, In-Game Purchases, Users Interact",
+    "languages": "English",
+    "spec": {}
+  },
+  "natgeo": {
+    "storeID": "9P8SWK1JMFB4",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft Corporation",
+    "rating": 4.8,
+    "count": 440,
+    "size": "16 MB",
+    "date": "2018-03-21",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 14951.0 or higher",
+      "Architecture": "neutral"
+    }
+  },
+  "ocean": {
+    "storeID": "9PC518KC75BT",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft Corporation",
+    "rating": 4.8,
+    "count": 480,
+    "size": "17 MB",
+    "date": "2019-10-29",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 14951.0 or higher",
+      "Architecture": "neutral"
+    }
+  },
+  "office": {
+    "storeID": "CFQ7TTC0K5BF",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft Corporation",
+    "rating": 3.9,
+    "count": 114,
+    "size": "3.7 GB",
+    "date": "2020-04-21",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {}
+  },
+  "ori": {
+    "storeID": "9N8CD0XZKLP4",
+    "publisher": "Xbox Game Studios",
+    "developer": "Moon Studios",
+    "rating": 4.6,
+    "count": 695,
+    "size": "12.3 GB",
+    "date": "2020-03-11",
+    "age": "E",
+    "advice": "Mild Fantasy Violence",
+    "languages": "English, Chinese, Danish, Dutch, Finnish, French",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 11",
+      "Memory": "8 GB",
+      "Video Memory": "2 GB",
+      "Processor": "AMD Athlon X4 | Intel Core i5 4460",
+      "Graphics Processor": "Nvidia GTX 950 | AMD R7 370"
+    }
+  },
+  "powertoys": {
+    "storeID": "XP89DCGQ3K6VLD",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft",
+    "rating": 4.4,
+    "count": 3665,
+    "size": "290 MB",
+    "date": "2019-09-05",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English, Chinese, Czech, Dutch, French, Portuguese",
+    "spec": {
+      "Architecture": "x64, Arm64",
+      "OS": "Windows 10 or higher"
+    }
+  },
+  "roblox": {
+    "storeID": "9PMF91N3LZ3M",
+    "publisher": "Roblox Corporation",
+    "developer": "Roblox Corporation",
+    "rating": 4.3,
+    "count": 24914,
+    "size": "428 MB",
+    "date": "2025-09-11",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-Game Purchases (Includes Random Items), Users Interact",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64"
+    }
+  },
+  "sea": {
+    "storeID": "9P2N57MC619K",
+    "publisher": "Microsoft Studios",
+    "developer": "Rare Ltd",
+    "rating": 4.1,
+    "count": 19763,
+    "size": "58.4 GB",
+    "date": "2018-03-20",
+    "age": "T",
+    "advice": "Crude Humor, Use of Alcohol, Violence",
+    "languages": "English, Chinese, French, German, Italian, Japanese",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 11",
+      "Memory": "8 GB",
+      "Video Memory": "2 GB",
+      "Processor": "Intel i3 4170 @ 3.7 GHz or AMD FX-6300 @ 3.5 GHz",
+      "Graphics Processor": "Nvidia GeForce GTX 660 or AMD Radeon R9 270"
+    }
+  },
+  "silksong": {
+    "storeID": "9N116V0599HB",
+    "publisher": "Team Cherry",
+    "developer": "Team Cherry",
+    "rating": 4.5,
+    "count": 1190,
+    "size": "10.0 GB",
+    "date": "2025-09-04",
+    "age": "E10+",
+    "advice": "Animated Blood, Fantasy Violence, Mild Language",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 10",
+      "Memory": "4 GB",
+      "Processor": "Intel Core i3-3240, AMD FX-4300",
+      "Graphics Processor": "GeForce GTX 560 Ti (1GB), Radeon HD 7750 (1GB)"
+    }
+  },
+  "spotify": {
+    "storeID": "9NCBCSZSJRSB",
+    "publisher": "Spotify AB",
+    "developer": "Spotify AB",
+    "rating": 4.2,
+    "count": 35071,
+    "size": "239 MB",
+    "date": "2017-10-24",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-App Purchases",
+    "languages": "English, Afrikaans, Amharic, Arabic, Azerbaijani, Bangla",
+    "spec": {
+      "OS": "Windows 10 version 14393.351 or higher",
+      "Architecture": "x86, x64, Arm64"
+    }
+  },
+  "stardew": {
+    "storeID": "9MWR1NC6VQ6L",
+    "publisher": "ConcernedApe",
+    "developer": "ConcernedApe",
+    "rating": 4.8,
+    "count": 2974,
+    "size": "728 MB",
+    "date": "2021-12-02",
+    "age": "E10+",
+    "advice": "Fantasy Violence, Mild Blood, Mild Language",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64",
+      "DirectX": "Version 10",
+      "Memory": "1 GB",
+      "Video Memory": "1 GB"
+    }
+  },
+  "thieves": {
+    "storeID": "9PKJ8H8NM83M",
+    "publisher": "Microsoft Studios",
+    "developer": "Rare Ltd",
+    "rating": 4.4,
+    "count": 13,
+    "size": "10 MB",
+    "date": "2025-11-18",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "neutral"
+    }
+  },
+  "tiktok": {
+    "storeID": "9NH2GPH4JZS4",
+    "publisher": "TikTok Pte. Ltd.",
+    "developer": "TikTok Pte. Ltd.",
+    "rating": 4.2,
+    "count": 10140,
+    "size": "1 MB",
+    "date": "2021-06-24",
+    "age": "T",
+    "advice": "Diverse Content: Discretion Advised, In-App Purchases, Users Interact",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 16299.0 or higher",
+      "Architecture": "x86, neutral"
+    }
+  },
+  "vscode": {
+    "storeID": "XP9KHM4BK9FZ7Q",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft",
+    "rating": 3.2,
+    "count": 10701,
+    "size": "420 MB",
+    "date": "2015-04-29",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "Architecture": "x64, Arm64",
+      "OS": "Windows 10 or higher"
+    }
+  },
+  "whatsapp": {
+    "storeID": "9NKSQGP7F2NH",
+    "publisher": "WhatsApp Inc.",
+    "developer": "WhatsApp Inc.",
+    "rating": 4.6,
+    "count": 323765,
+    "size": "220 MB",
+    "date": "2017-02-01",
+    "age": "E",
+    "advice": "In-App Purchases, Shares Location, Users Interact",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 18362.0 or higher",
+      "Architecture": "x64, Arm64"
+    }
+  },
+  "winter": {
+    "storeID": "9PDGMVBBRVPH",
+    "publisher": "Microsoft Corporation",
+    "developer": "Microsoft Corporation",
+    "rating": 4.4,
+    "count": 80,
+    "size": "9 MB",
+    "date": "2017-12-01",
+    "age": "E",
+    "advice": "Suitable for all ages",
+    "languages": "English",
+    "spec": {
+      "OS": "Windows 10 version 14951.0 or higher",
+      "Architecture": "neutral"
+    }
+  },
+  "figma": {
+    "storeID": "",
+    "publisher": "Figma, Inc.",
+    "developer": "Figma, Inc.",
+    "rating": 4.7,
+    "count": 3700,
+    "size": "232 MB",
+    "date": "2016-09-27",
+    "age": "E",
+    "advice": "Users Interact",
+    "languages": "English, French, German, Japanese",
+    "spec": {
+      "Memory": "4 GB"
+    }
+  }
+}
